@@ -26,4 +26,5 @@ dependencies = [
     "numpy",
     "scikit-learn",
     "torch>=2.15.0",
+    "sentence-transformers>=6.3.0",
 ]

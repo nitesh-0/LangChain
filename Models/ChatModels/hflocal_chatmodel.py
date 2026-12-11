@@ -10,3 +10,4 @@ model = ChatHuggingFace(llm=llm)
 
 result = model.invoke("why was 26/11 mumbai attack conducted?")
 print(result.content)
+
