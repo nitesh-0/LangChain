@@ -14,3 +14,4 @@ model = ChatHuggingFace(llm=llm)
 result = model.invoke("What is the capital city of Nepal")
 
 print(result.content)
+
