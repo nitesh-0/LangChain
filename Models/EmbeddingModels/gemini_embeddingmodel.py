@@ -30,4 +30,4 @@ documents = [
 vectors = embedding.embed_documents(documents)
 print("\nNumber of vectors:", len(vectors))
 for text, vec in zip(documents, vectors):
-    print(f"{text!r} -> first 5 numbers: {vec[:5]}")
+    print(f"{text!r} -> first 32 numbers: {vec[:32]}")
